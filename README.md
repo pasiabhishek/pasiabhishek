@@ -51,6 +51,6 @@ I'm **Pasi Abhishek** (also published as **Master Aazam**), a **B.Sc. IT ’27**
 
 2025 ──●  Computer Literacy Trainer    R. Jhunjhunwala College   Oct – Dec 2025
 
-2023 ──●  Author                       Self-Published            Apr 2023 – Present
+2024 ──●  Author                       Self-Published            Apr 2023 – Present
           Lekh by Aazam · Raagwaanjyoti
 ```
