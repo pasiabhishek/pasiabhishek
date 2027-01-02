@@ -39,10 +39,13 @@ Currently strengthening my Data Structures & Algorithms skills while building pr
 </div>
 
 **Core Focus**
-- Frontend: React.js, Next.js, JavaScript, Tailwind CSS
+- Languages: JavaScript (ES6+), Java, Python, HTML5, CSS3
+- Frontend: React.js, Next.js, GSAP, Framer Motion, Shadcn, Responsive UI Design
 - Backend: Node.js, Express.js, REST APIs
-- Database: MongoDB, SQL
-- Tools: Git, GitHub, Postman, Vercel, npm
+- Databases: MongoDB, SOL
+- Tools & Testing: Git, GitHub, npm, Vitest, Postman, VS Code, Vercel, Render
+- Software Engineering: API Architecture, State Management, Debugging, Problem Solving, Version Control
+
 
 ---
 
